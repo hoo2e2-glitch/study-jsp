@@ -3,6 +3,31 @@
 <mapper namespace = "product">
 	<insert id="insert" parameterType="com.app.vo.ProductVO">
 		INSERT INTO TBL_PRODUCT(ID, PRODUCT_NAME, PRODUCT_PRICE, PRODUCT_STOCK)
-		VALUES(SEQ_PRODUCT.NEXTVAL, #{name}, #{price}, #{stock})	
+		VALUES(SEQ_PRODUCT.NEXTVAL, #{productName}, #{productPrice}, #{productStock})
 	</insert>
+	
+	<select id = "selectAll" resultType = "ProductVO">
+		SELECT ID, PRODUCT_NAME, PRODUCT_PRICE, PRODUCT_STOCK  
+		FROM TBL_PRODUCT
+		ORDER BY ID DESC 
+	</select>
+	
+	<select id = "select" parameterType="Long" resultType = "ProductVO">
+		SELECT ID, PRODUCT_NAME, PRODUCT_PRICE, PRODUCT_STOCK  
+		FROM TBL_PRODUCT
+		WHERE ID = #{id}
+	</select>
+	
+	<update id="update" parameterType="ProductVO">
+		UPDATE TBL_PRODUCT 
+		SET PRODUCT_NAME = #{productName}, PRODUCT_PRICE = #{productPrice}, PRODUCT_STOCK = #{productStock}
+		WHERE ID = #{iD}
+	</update>
+	
+	<delete id="delete" parameterType="ProductVO">
+		DELETE FROM TBL_PRODUCT
+		WHERE ID = #{iD}
+	</delete>
+	
+	
 </mapper>

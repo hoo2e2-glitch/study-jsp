@@ -4,62 +4,76 @@ import java.util.Objects;
 
 public class ProductVO {
 	
-	private Long ID;
-	private String name;
-	private int price;
-	private int stock;
+	private Long iD;
+	private String productName;
+	private int productPrice;
+	private int productStock;
+	
 	
 	public ProductVO() {;}
 
-	public ProductVO(Long iD, String name, int price, int stock) {
+
+	public ProductVO(Long iD, String productName, int productPrice, int productStock) {
 		super();
-		ID = iD;
-		this.name = name;
-		this.price = price;
-		this.stock = stock;
+		this.iD = iD;
+		this.productName = productName;
+		this.productPrice = productPrice;
+		this.productStock = productStock;
 	}
 
-	public Long getID() {
-		return ID;
+
+	public Long getiD() {
+		return iD;
 	}
 
-	public void setID(Long iD) {
-		ID = iD;
+
+	public void setiD(Long iD) {
+		this.iD = iD;
 	}
 
-	public String getName() {
-		return name;
+
+	public String getProductName() {
+		return productName;
 	}
 
-	public void setName(String name) {
-		this.name = name;
+
+	public void setProductName(String productName) {
+		this.productName = productName;
 	}
 
-	public int getPrice() {
-		return price;
+
+	public int getProductPrice() {
+		return productPrice;
 	}
 
-	public void setPrice(int price) {
-		this.price = price;
+
+	public void setProductPrice(int productPrice) {
+		this.productPrice = productPrice;
 	}
 
-	public int getStock() {
-		return stock;
+
+	public int getProductStock() {
+		return productStock;
 	}
 
-	public void setStock(int stock) {
-		this.stock = stock;
+
+	public void setProductStock(int productStock) {
+		this.productStock = productStock;
 	}
+
 
 	@Override
 	public String toString() {
-		return "ProductVO [ID=" + ID + ", name=" + name + ", price=" + price + ", stock=" + stock + "]";
+		return "ProductVO [iD=" + iD + ", productName=" + productName + ", productPrice=" + productPrice
+				+ ", productStock=" + productStock + "]";
 	}
+
 
 	@Override
 	public int hashCode() {
-		return Objects.hash(ID);
+		return Objects.hash(iD);
 	}
+
 
 	@Override
 	public boolean equals(Object obj) {
@@ -70,9 +84,10 @@ public class ProductVO {
 		if (getClass() != obj.getClass())
 			return false;
 		ProductVO other = (ProductVO) obj;
-		return Objects.equals(ID, other.ID);
+		return Objects.equals(iD, other.iD);
 	}
 	
 	
 	
+
 }

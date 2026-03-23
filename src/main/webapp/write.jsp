@@ -15,7 +15,6 @@
 	<form action="write-ok" method="post">
 	<label>
 		<span>상품명</span>
-		
 		<input name="productName" placeholder="상품명" />
 	</label>
 	<label>
@@ -30,5 +29,4 @@
 	<button>상품 등록</button>
 	</form>
 </body>
-
 </html>
