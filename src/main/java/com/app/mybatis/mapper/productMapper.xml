@@ -24,7 +24,7 @@
 		WHERE ID = #{iD}
 	</update>
 	
-	<delete id="delete" parameterType="ProductVO">
+	<delete id="delete" parameterType="Long">
 		DELETE FROM TBL_PRODUCT
 		WHERE ID = #{iD}
 	</delete>
